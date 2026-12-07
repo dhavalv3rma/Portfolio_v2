@@ -1,10 +1,10 @@
 User-agent: *
-Allow: /
-Allow: /assets/
-Allow: /icon.png
-Allow: /icon-192.png
-Allow: /icon-512.png
-Allow: /resume-seo-icon.png
-Allow: /resume.pdf
+Allow: /Portfolio_v2/
+Allow: /Portfolio_v2/assets/
+Allow: /Portfolio_v2/icon.png
+Allow: /Portfolio_v2/icon-192.png
+Allow: /Portfolio_v2/icon-512.png
+Allow: /Portfolio_v2/resume-seo-icon.png
+Allow: /Portfolio_v2/resume.pdf
 
-Sitemap: https://dhavalverma.in/sitemap.xml
+Sitemap: https://dhavalv3rma.github.io/Portfolio_v2/sitemap.xml

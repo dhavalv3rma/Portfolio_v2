@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://dhavalverma.in/</loc>
+    <loc>https://dhavalv3rma.github.io/Portfolio_v2/</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dhavalverma.in/resume-seo-icon.png</image:loc>
+      <image:loc>https://dhavalv3rma.github.io/Portfolio_v2/resume-seo-icon.png</image:loc>
       <image:title>Dhaval Verma Resume Portfolio</image:title>
     </image:image>
   </url>

@@ -465,7 +465,7 @@ export default function App() {
               {/* RESUME DOWNLOAD BUTTON */}
               <div className="mt-12">
                 <a
-                  href="/resume.pdf"
+                  href={`${import.meta.env.BASE_URL}resume.pdf`}
                   onClick={(e) => { e.preventDefault(); alert("Resume PDF download link clicked."); }}
                   className="inline-flex items-center gap-2 font-semibold text-slate-200 hover:text-teal-300 transition-colors group text-sm"
                 >
@@ -663,7 +663,7 @@ export default function App() {
       {/* FLOATING RESUME DOWNLOAD BAR (BLURRY STRIP ON MOBILE, FLOATING PILL ON DESKTOP) */}
       <div className="fixed bottom-0 inset-x-0 z-40 bg-slate-900/75 px-6 py-4 backdrop-blur flex justify-end items-center lg:bg-transparent lg:backdrop-blur-none lg:p-0 lg:bottom-6 lg:right-6 lg:left-auto lg:w-auto lg:pointer-events-none">
         <a
-          href="/resume.pdf"
+          href={`${import.meta.env.BASE_URL}resume.pdf`}
           target="_blank"
           rel="noreferrer"
           className="pointer-events-auto inline-flex items-center gap-2 rounded-full bg-slate-800/90 border border-slate-700/80 px-4 py-2.5 text-xs font-semibold text-slate-200 shadow-xl backdrop-blur-md hover:bg-slate-800 hover:border-teal-400/50 hover:text-teal-300 hover:shadow-teal-500/10 transition-all duration-300 group"
